@@ -6,8 +6,8 @@
 
 > Multi-hop agentic RAG over clinical trial data — with conflict detection, evidence chains, and production monitoring.
 
-**[Live Demo](https://clinicalmind-streamlit-483186754561.us-west1.run.app)**
-(P.S. The demo can be slow to respond: it runs on Google Cloud Run and reads from a FUSE-mounted database.)
+<!--**[Live Demo](https://clinicalmind-streamlit-483186754561.us-west1.run.app)**
+(P.S. The demo can be slow to respond: it runs on Google Cloud Run and reads from a FUSE-mounted database.)-->
 
 ---
 
